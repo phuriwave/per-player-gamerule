@@ -17,6 +17,7 @@ jobs:
         run: |
           mkdir -p mod_src
           unzip -o PerPlayerGamerule-fabric-26.2.zip -d mod_src
+          sed -i 's/source -> source.hasPermission/Commands.hasPermission/g' mod_src/src/main/java/com/example/perplayergamerule/command/SetGameRuleCommand.java
 
       - name: Set up Java 25
         uses: actions/setup-java@v4
